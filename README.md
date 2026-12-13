@@ -1,6 +1,6 @@
 # NumPy    Python Data Science Handbook
 NumPy is a Python library for working with data quickly and easily. It mainly works with multi-dimensional arrays and makes calculations very fast.
-
+# NumPy — Python Data Science Handbook
 Main points:
 
 ndarray — multi-dimensional array.
